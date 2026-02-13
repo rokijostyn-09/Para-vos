@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>jajajaj</title>
+
+<style>
+body{
+    background-color:#ffe6f0;
+    text-align:center;
+    font-family: Arial, sans-serif;
+    margin-top:100px;
+}
+
+h1{
+    color:#cc0066;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Toma para vos </h1>
+
+<img src="https://i.pinimg.com/736x/9c/36/b5/9c36b583a1506eb9c12d6d2fb14d487d.jpg" width="300">
+<br><br>
+
+<img src="09.jpg" width="300">
+</body>
+</html>
